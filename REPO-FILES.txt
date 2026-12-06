@@ -1,0 +1,16 @@
+# What goes into the public repo. Anything not listed here stays out, apart from logs/ and results/.
+README.md
+.gitignore
+REPO-FILES.txt
+ledger.py
+moss_http.py
+make_index.py
+inference_tests.py
+tasks_tests.py
+ground_truth.py
+summarise.py
+scan_secrets.py
+dry_run.py
+data/faq.json
+tests/fake_moss.py
+tests/test_suite.py

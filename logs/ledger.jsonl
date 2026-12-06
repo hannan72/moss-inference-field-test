@@ -1,0 +1,417 @@
+{"t": "2026-12-03T09:14:17Z", "op": "reserve", "id": "0bd30bba", "group": "portal", "usd": 0.01, "what": "A3-A6, 9 Playground calls on 3 Dec, portal shows < 0.01"}
+{"t": "2026-12-03T09:14:17Z", "op": "settle", "id": "0bd30bba", "usd": 0.01, "note": "added by hand", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:16Z", "op": "reserve", "id": "1237f70a", "group": "inference", "usd": 0.001639, "what": "b1"}
+{"t": "2026-12-03T09:17:16Z", "op": "settle", "id": "1237f70a", "usd": 2.8e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:16Z", "op": "reserve", "id": "3e5256f2", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T09:17:17Z", "op": "settle", "id": "3e5256f2", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:17Z", "op": "reserve", "id": "f70574ea", "group": "inference", "usd": 0.001616, "what": "b1"}
+{"t": "2026-12-03T09:17:18Z", "op": "settle", "id": "f70574ea", "usd": 2.6e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:18Z", "op": "reserve", "id": "f844d98c", "group": "inference", "usd": 0.00162, "what": "b1"}
+{"t": "2026-12-03T09:17:19Z", "op": "settle", "id": "f844d98c", "usd": 2.6e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:19Z", "op": "reserve", "id": "f8a12872", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T09:17:20Z", "op": "settle", "id": "f8a12872", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:20Z", "op": "reserve", "id": "fd066628", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T09:17:21Z", "op": "settle", "id": "fd066628", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:21Z", "op": "reserve", "id": "59259ffd", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T09:17:22Z", "op": "settle", "id": "59259ffd", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:22Z", "op": "reserve", "id": "4967591a", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T09:17:23Z", "op": "settle", "id": "4967591a", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:23Z", "op": "reserve", "id": "eab6ff0b", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T09:17:24Z", "op": "settle", "id": "eab6ff0b", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:24Z", "op": "reserve", "id": "ad75bd8a", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T09:17:25Z", "op": "settle", "id": "ad75bd8a", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:25Z", "op": "reserve", "id": "4d257c0d", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T09:17:26Z", "op": "settle", "id": "4d257c0d", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:26Z", "op": "reserve", "id": "4f0cc230", "group": "inference", "usd": 0.001, "what": "b1"}
+{"t": "2026-12-03T09:17:26Z", "op": "settle", "id": "4f0cc230", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:26Z", "op": "reserve", "id": "44b306fe", "group": "inference", "usd": 0.001633, "what": "b1"}
+{"t": "2026-12-03T09:17:32Z", "op": "settle", "id": "44b306fe", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:32Z", "op": "reserve", "id": "a20f2e06", "group": "inference", "usd": 0.00163, "what": "b1"}
+{"t": "2026-12-03T09:17:33Z", "op": "settle", "id": "a20f2e06", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:17:33Z", "op": "reserve", "id": "602e5c55", "group": "inference", "usd": 0.00154, "what": "b1"}
+{"t": "2026-12-03T09:17:33Z", "op": "settle", "id": "602e5c55", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:36Z", "op": "reserve", "id": "cfea98f0", "group": "inference", "usd": 0.001546, "what": "b2"}
+{"t": "2026-12-03T09:19:37Z", "op": "settle", "id": "cfea98f0", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:37Z", "op": "reserve", "id": "8bc1ed3b", "group": "inference", "usd": 0.001554, "what": "b2"}
+{"t": "2026-12-03T09:19:38Z", "op": "settle", "id": "8bc1ed3b", "usd": 2.6e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:38Z", "op": "reserve", "id": "caf9e10e", "group": "inference", "usd": 0.001555, "what": "b2"}
+{"t": "2026-12-03T09:19:39Z", "op": "settle", "id": "caf9e10e", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:39Z", "op": "reserve", "id": "8f0d6888", "group": "inference", "usd": 0.001553, "what": "b2"}
+{"t": "2026-12-03T09:19:40Z", "op": "settle", "id": "8f0d6888", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:40Z", "op": "reserve", "id": "f3497722", "group": "inference", "usd": 0.001551, "what": "b2"}
+{"t": "2026-12-03T09:19:41Z", "op": "settle", "id": "f3497722", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:41Z", "op": "reserve", "id": "85df4581", "group": "inference", "usd": 0.001557, "what": "b2"}
+{"t": "2026-12-03T09:19:41Z", "op": "settle", "id": "85df4581", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:41Z", "op": "reserve", "id": "f5010589", "group": "inference", "usd": 0.001553, "what": "b2"}
+{"t": "2026-12-03T09:19:42Z", "op": "settle", "id": "f5010589", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:42Z", "op": "reserve", "id": "dccdc3d8", "group": "inference", "usd": 0.001552, "what": "b2"}
+{"t": "2026-12-03T09:19:43Z", "op": "settle", "id": "dccdc3d8", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:43Z", "op": "reserve", "id": "7bf80526", "group": "inference", "usd": 0.001559, "what": "b2"}
+{"t": "2026-12-03T09:19:43Z", "op": "settle", "id": "7bf80526", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:43Z", "op": "reserve", "id": "3aad4a45", "group": "inference", "usd": 0.001554, "what": "b2"}
+{"t": "2026-12-03T09:19:44Z", "op": "settle", "id": "3aad4a45", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:44Z", "op": "reserve", "id": "3fd5b80c", "group": "inference", "usd": 0.001554, "what": "b2"}
+{"t": "2026-12-03T09:19:45Z", "op": "settle", "id": "3fd5b80c", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:45Z", "op": "reserve", "id": "4f8964b9", "group": "inference", "usd": 0.001555, "what": "b2"}
+{"t": "2026-12-03T09:19:46Z", "op": "settle", "id": "4f8964b9", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:46Z", "op": "reserve", "id": "3ef35aba", "group": "inference", "usd": 0.001563, "what": "b2"}
+{"t": "2026-12-03T09:19:46Z", "op": "settle", "id": "3ef35aba", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:46Z", "op": "reserve", "id": "a7bbf579", "group": "inference", "usd": 0.001564, "what": "b2"}
+{"t": "2026-12-03T09:19:47Z", "op": "settle", "id": "a7bbf579", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:47Z", "op": "reserve", "id": "7e52612f", "group": "inference", "usd": 0.001556, "what": "b2"}
+{"t": "2026-12-03T09:19:48Z", "op": "settle", "id": "7e52612f", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:48Z", "op": "reserve", "id": "85ebfd69", "group": "inference", "usd": 0.001575, "what": "b2"}
+{"t": "2026-12-03T09:19:49Z", "op": "settle", "id": "85ebfd69", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:49Z", "op": "reserve", "id": "cabc9e0a", "group": "inference", "usd": 0.001554, "what": "b2"}
+{"t": "2026-12-03T09:19:50Z", "op": "settle", "id": "cabc9e0a", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:50Z", "op": "reserve", "id": "2d13942e", "group": "inference", "usd": 0.001558, "what": "b2"}
+{"t": "2026-12-03T09:19:51Z", "op": "settle", "id": "2d13942e", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:51Z", "op": "reserve", "id": "236d434d", "group": "inference", "usd": 0.001676, "what": "b2"}
+{"t": "2026-12-03T09:19:51Z", "op": "settle", "id": "236d434d", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:51Z", "op": "reserve", "id": "0a7e392c", "group": "inference", "usd": 0.001574, "what": "b2"}
+{"t": "2026-12-03T09:19:52Z", "op": "settle", "id": "0a7e392c", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:52Z", "op": "reserve", "id": "857e0326", "group": "inference", "usd": 0.001571, "what": "b2"}
+{"t": "2026-12-03T09:19:53Z", "op": "settle", "id": "857e0326", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:53Z", "op": "reserve", "id": "ad97b195", "group": "inference", "usd": 0.001563, "what": "b2"}
+{"t": "2026-12-03T09:19:54Z", "op": "settle", "id": "ad97b195", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:54Z", "op": "reserve", "id": "1e697db8", "group": "inference", "usd": 0.001565, "what": "b2"}
+{"t": "2026-12-03T09:19:55Z", "op": "settle", "id": "1e697db8", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:55Z", "op": "reserve", "id": "b63932c9", "group": "inference", "usd": 0.001551, "what": "b2"}
+{"t": "2026-12-03T09:19:56Z", "op": "settle", "id": "b63932c9", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:56Z", "op": "reserve", "id": "2b8179cc", "group": "inference", "usd": 0.001551, "what": "b2"}
+{"t": "2026-12-03T09:19:56Z", "op": "settle", "id": "2b8179cc", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:56Z", "op": "reserve", "id": "d38d6635", "group": "inference", "usd": 0.001549, "what": "b2"}
+{"t": "2026-12-03T09:19:57Z", "op": "settle", "id": "d38d6635", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:57Z", "op": "reserve", "id": "76f5b303", "group": "inference", "usd": 0.001551, "what": "b2"}
+{"t": "2026-12-03T09:19:58Z", "op": "settle", "id": "76f5b303", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:58Z", "op": "reserve", "id": "2c87e486", "group": "inference", "usd": 0.001554, "what": "b2"}
+{"t": "2026-12-03T09:19:59Z", "op": "settle", "id": "2c87e486", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:59Z", "op": "reserve", "id": "a3a64b8b", "group": "inference", "usd": 0.001878, "what": "b3"}
+{"t": "2026-12-03T09:19:59Z", "op": "settle", "id": "a3a64b8b", "usd": 6.8e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:19:59Z", "op": "reserve", "id": "88e5701a", "group": "inference", "usd": 0.001884, "what": "b3"}
+{"t": "2026-12-03T09:20:00Z", "op": "settle", "id": "88e5701a", "usd": 6.8e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:00Z", "op": "reserve", "id": "0b5adb6e", "group": "inference", "usd": 0.001911, "what": "b3"}
+{"t": "2026-12-03T09:20:01Z", "op": "settle", "id": "0b5adb6e", "usd": 0.000105, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:01Z", "op": "reserve", "id": "86c6d97d", "group": "inference", "usd": 0.001917, "what": "b3"}
+{"t": "2026-12-03T09:20:02Z", "op": "settle", "id": "86c6d97d", "usd": 0.000105, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:02Z", "op": "reserve", "id": "84863de1", "group": "inference", "usd": 0.001645, "what": "b3"}
+{"t": "2026-12-03T09:20:03Z", "op": "settle", "id": "84863de1", "usd": 0.001645, "note": "status 200, no usage reported: counted in full", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:03Z", "op": "reserve", "id": "6dc59cbc", "group": "inference", "usd": 0.001557, "what": "b4"}
+{"t": "2026-12-03T09:20:04Z", "op": "settle", "id": "6dc59cbc", "usd": 5.3e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:04Z", "op": "reserve", "id": "b5404410", "group": "inference", "usd": 0.001561, "what": "b4"}
+{"t": "2026-12-03T09:20:05Z", "op": "settle", "id": "b5404410", "usd": 5.3e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:05Z", "op": "reserve", "id": "e69dd0ba", "group": "inference", "usd": 0.001564, "what": "b4"}
+{"t": "2026-12-03T09:20:06Z", "op": "settle", "id": "e69dd0ba", "usd": 5.3e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:06Z", "op": "reserve", "id": "aedad323", "group": "inference", "usd": 0.002234, "what": "b4"}
+{"t": "2026-12-03T09:20:07Z", "op": "settle", "id": "aedad323", "usd": 0.002234, "note": "status 200, no usage reported: counted in full", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:07Z", "op": "reserve", "id": "f9e46271", "group": "inference", "usd": 0.001623, "what": "b4"}
+{"t": "2026-12-03T09:20:07Z", "op": "settle", "id": "f9e46271", "usd": 2.6e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:07Z", "op": "reserve", "id": "35ef9826", "group": "inference", "usd": 0.05, "what": "b4"}
+{"t": "2026-12-03T09:20:08Z", "op": "settle", "id": "35ef9826", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:08Z", "op": "reserve", "id": "436c7d16", "group": "inference", "usd": 0.05, "what": "b4"}
+{"t": "2026-12-03T09:20:09Z", "op": "settle", "id": "436c7d16", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:09Z", "op": "reserve", "id": "5a9cb007", "group": "inference", "usd": 0.05, "what": "b4"}
+{"t": "2026-12-03T09:20:10Z", "op": "settle", "id": "5a9cb007", "usd": 2.6e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:10Z", "op": "reserve", "id": "b6278ac6", "group": "inference", "usd": 0.001752, "what": "b5"}
+{"t": "2026-12-03T09:20:11Z", "op": "settle", "id": "b6278ac6", "usd": 0.000154, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:11Z", "op": "reserve", "id": "dfd47254", "group": "inference", "usd": 0.001752, "what": "b5"}
+{"t": "2026-12-03T09:20:12Z", "op": "settle", "id": "dfd47254", "usd": 0.000133, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:12Z", "op": "reserve", "id": "439108c1", "group": "inference", "usd": 0.001751, "what": "b5"}
+{"t": "2026-12-03T09:20:19Z", "op": "settle", "id": "439108c1", "usd": 0.000209, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:19Z", "op": "reserve", "id": "82a136fb", "group": "inference", "usd": 0.001768, "what": "b5"}
+{"t": "2026-12-03T09:20:20Z", "op": "settle", "id": "82a136fb", "usd": 0.00016, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:20Z", "op": "reserve", "id": "77cc2c22", "group": "inference", "usd": 0.001766, "what": "b5"}
+{"t": "2026-12-03T09:20:21Z", "op": "settle", "id": "77cc2c22", "usd": 0.000154, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:21Z", "op": "reserve", "id": "544c90c1", "group": "inference", "usd": 0.001766, "what": "b5"}
+{"t": "2026-12-03T09:20:22Z", "op": "settle", "id": "544c90c1", "usd": 0.00013, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:22Z", "op": "reserve", "id": "4a7afaa5", "group": "inference", "usd": 0.001765, "what": "b5"}
+{"t": "2026-12-03T09:20:29Z", "op": "settle", "id": "4a7afaa5", "usd": 0.000193, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:29Z", "op": "reserve", "id": "a1c6c8f6", "group": "inference", "usd": 0.001785, "what": "b5"}
+{"t": "2026-12-03T09:20:30Z", "op": "settle", "id": "a1c6c8f6", "usd": 0.000153, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:30Z", "op": "reserve", "id": "98e84937", "group": "inference", "usd": 0.001857, "what": "b5"}
+{"t": "2026-12-03T09:20:31Z", "op": "settle", "id": "98e84937", "usd": 0.000203, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:31Z", "op": "reserve", "id": "cbd665a3", "group": "inference", "usd": 0.001865, "what": "b5"}
+{"t": "2026-12-03T09:20:32Z", "op": "settle", "id": "cbd665a3", "usd": 0.000156, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:32Z", "op": "reserve", "id": "c85bd967", "group": "inference", "usd": 0.001757, "what": "b5"}
+{"t": "2026-12-03T09:20:33Z", "op": "settle", "id": "c85bd967", "usd": 0.000154, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:33Z", "op": "reserve", "id": "30ab3116", "group": "inference", "usd": 0.001753, "what": "b5"}
+{"t": "2026-12-03T09:20:35Z", "op": "settle", "id": "30ab3116", "usd": 0.000154, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:35Z", "op": "reserve", "id": "499bc767", "group": "inference", "usd": 0.001832, "what": "b5"}
+{"t": "2026-12-03T09:20:36Z", "op": "settle", "id": "499bc767", "usd": 0.000162, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:36Z", "op": "reserve", "id": "e2df5321", "group": "inference", "usd": 0.001827, "what": "b5"}
+{"t": "2026-12-03T09:20:37Z", "op": "settle", "id": "e2df5321", "usd": 0.00018, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:37Z", "op": "reserve", "id": "e3d2364a", "group": "inference", "usd": 0.001834, "what": "b5"}
+{"t": "2026-12-03T09:20:38Z", "op": "settle", "id": "e3d2364a", "usd": 0.00017, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:38Z", "op": "reserve", "id": "0747cd92", "group": "inference", "usd": 0.001839, "what": "b5"}
+{"t": "2026-12-03T09:20:39Z", "op": "settle", "id": "0747cd92", "usd": 0.000147, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:39Z", "op": "reserve", "id": "569893a4", "group": "inference", "usd": 0.003427, "what": "b5"}
+{"t": "2026-12-03T09:20:40Z", "op": "settle", "id": "569893a4", "usd": 0.000574, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:40Z", "op": "reserve", "id": "e8f11b79", "group": "inference", "usd": 0.001828, "what": "b5"}
+{"t": "2026-12-03T09:20:41Z", "op": "settle", "id": "e8f11b79", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:41Z", "op": "reserve", "id": "2c592060", "group": "inference", "usd": 0.002012, "what": "b6"}
+{"t": "2026-12-03T09:20:42Z", "op": "settle", "id": "2c592060", "usd": 0.000121, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:42Z", "op": "reserve", "id": "431e31aa", "group": "inference", "usd": 0.002012, "what": "b6"}
+{"t": "2026-12-03T09:20:43Z", "op": "settle", "id": "431e31aa", "usd": 0.000177, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:43Z", "op": "reserve", "id": "8ef2aeaf", "group": "inference", "usd": 0.002023, "what": "b6"}
+{"t": "2026-12-03T09:20:45Z", "op": "settle", "id": "8ef2aeaf", "usd": 0.000177, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:45Z", "op": "reserve", "id": "d7332007", "group": "inference", "usd": 0.002023, "what": "b6"}
+{"t": "2026-12-03T09:20:46Z", "op": "settle", "id": "d7332007", "usd": 0.000177, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:46Z", "op": "reserve", "id": "bf462cc6", "group": "inference", "usd": 0.002013, "what": "b6"}
+{"t": "2026-12-03T09:20:47Z", "op": "settle", "id": "bf462cc6", "usd": 0.000134, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:47Z", "op": "reserve", "id": "882f346b", "group": "inference", "usd": 0.001683, "what": "b6"}
+{"t": "2026-12-03T09:20:48Z", "op": "settle", "id": "882f346b", "usd": 4.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:48Z", "op": "reserve", "id": "91940dc2", "group": "inference", "usd": 0.001694, "what": "b6"}
+{"t": "2026-12-03T09:20:49Z", "op": "settle", "id": "91940dc2", "usd": 4.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:49Z", "op": "reserve", "id": "12339daf", "group": "inference", "usd": 0.001686, "what": "b6"}
+{"t": "2026-12-03T09:20:50Z", "op": "settle", "id": "12339daf", "usd": 6.2e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:20:50Z", "op": "reserve", "id": "47f3d8d2", "group": "inference", "usd": 0.001663, "what": "b6"}
+{"t": "2026-12-03T09:20:50Z", "op": "settle", "id": "47f3d8d2", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:22Z", "op": "reserve", "id": "486a0f7d", "group": "inference", "usd": 0.01, "what": "index startBuild"}
+{"t": "2026-12-03T09:36:25Z", "op": "settle", "id": "486a0f7d", "usd": 0.01, "note": "ingest estimate", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:30Z", "op": "reserve", "id": "2e90ba6f", "group": "inference", "usd": 0.002149, "what": "b7"}
+{"t": "2026-12-03T09:36:33Z", "op": "settle", "id": "2e90ba6f", "usd": 0.000615, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:33Z", "op": "reserve", "id": "3b6ae8c6", "group": "inference", "usd": 0.001649, "what": "b7"}
+{"t": "2026-12-03T09:36:34Z", "op": "settle", "id": "3b6ae8c6", "usd": 3.9e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:34Z", "op": "reserve", "id": "aff68549", "group": "inference", "usd": 0.001649, "what": "b7"}
+{"t": "2026-12-03T09:36:34Z", "op": "settle", "id": "aff68549", "usd": 3.9e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:34Z", "op": "reserve", "id": "7b4c225c", "group": "inference", "usd": 0.002144, "what": "b7"}
+{"t": "2026-12-03T09:36:35Z", "op": "settle", "id": "7b4c225c", "usd": 0.000642, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:35Z", "op": "reserve", "id": "d588aca3", "group": "inference", "usd": 0.002122, "what": "b7"}
+{"t": "2026-12-03T09:36:36Z", "op": "settle", "id": "d588aca3", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:36Z", "op": "reserve", "id": "f52d8f79", "group": "inference", "usd": 0.002122, "what": "b7"}
+{"t": "2026-12-03T09:36:37Z", "op": "settle", "id": "f52d8f79", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:37Z", "op": "reserve", "id": "25aace80", "group": "inference", "usd": 0.101793, "what": "b7"}
+{"t": "2026-12-03T09:36:38Z", "op": "settle", "id": "25aace80", "usd": 0.000823, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:38Z", "op": "reserve", "id": "a4b08d4e", "group": "inference", "usd": 0.10178, "what": "b7"}
+{"t": "2026-12-03T09:36:39Z", "op": "settle", "id": "a4b08d4e", "usd": 0.000819, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:39Z", "op": "reserve", "id": "e6512a60", "group": "inference", "usd": 0.101798, "what": "b7"}
+{"t": "2026-12-03T09:36:40Z", "op": "settle", "id": "e6512a60", "usd": 0.000831, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:40Z", "op": "reserve", "id": "b37b053c", "group": "inference", "usd": 0.101641, "what": "b7"}
+{"t": "2026-12-03T09:36:41Z", "op": "settle", "id": "b37b053c", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:41Z", "op": "reserve", "id": "0248613d", "group": "inference", "usd": 0.101644, "what": "b7"}
+{"t": "2026-12-03T09:36:42Z", "op": "settle", "id": "0248613d", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:42Z", "op": "reserve", "id": "99fc40d0", "group": "inference", "usd": 0.101631, "what": "b7"}
+{"t": "2026-12-03T09:36:42Z", "op": "settle", "id": "99fc40d0", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:42Z", "op": "reserve", "id": "aab8b682", "group": "inference", "usd": 0.101656, "what": "b7"}
+{"t": "2026-12-03T09:36:43Z", "op": "settle", "id": "aab8b682", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:43Z", "op": "reserve", "id": "6a240d16", "group": "inference", "usd": 0.10167, "what": "b7"}
+{"t": "2026-12-03T09:36:44Z", "op": "settle", "id": "6a240d16", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:44Z", "op": "reserve", "id": "e9629a2d", "group": "inference", "usd": 0.10164, "what": "b7"}
+{"t": "2026-12-03T09:36:45Z", "op": "settle", "id": "e9629a2d", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:45Z", "op": "reserve", "id": "c3ed9365", "group": "inference", "usd": 0.10164, "what": "b7"}
+{"t": "2026-12-03T09:36:45Z", "op": "settle", "id": "c3ed9365", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:45Z", "op": "reserve", "id": "de4172b1", "group": "inference", "usd": 0.001628, "what": "b8"}
+{"t": "2026-12-03T09:36:46Z", "op": "settle", "id": "de4172b1", "usd": 2.8e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:46Z", "op": "reserve", "id": "d452ae6a", "group": "inference", "usd": 0.001628, "what": "b8"}
+{"t": "2026-12-03T09:36:47Z", "op": "settle", "id": "d452ae6a", "usd": 2e-06, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:47Z", "op": "reserve", "id": "5bd89319", "group": "inference", "usd": 0.001628, "what": "b8"}
+{"t": "2026-12-03T09:36:48Z", "op": "settle", "id": "5bd89319", "usd": 2.8e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:48Z", "op": "reserve", "id": "61fcad4a", "group": "inference", "usd": 0.004416, "what": "b8"}
+{"t": "2026-12-03T09:36:49Z", "op": "settle", "id": "61fcad4a", "usd": 0.000629, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:49Z", "op": "reserve", "id": "c7cf5182", "group": "inference", "usd": 0.004416, "what": "b8"}
+{"t": "2026-12-03T09:36:50Z", "op": "settle", "id": "c7cf5182", "usd": 0.000263, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:50Z", "op": "reserve", "id": "bb33f572", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:36:51Z", "op": "settle", "id": "bb33f572", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:51Z", "op": "reserve", "id": "ce86b3a2", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:36:51Z", "op": "settle", "id": "ce86b3a2", "usd": 0.000502, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:51Z", "op": "reserve", "id": "af3cf4fb", "group": "inference", "usd": 0.01, "what": "index addDocs"}
+{"t": "2026-12-03T09:36:57Z", "op": "settle", "id": "af3cf4fb", "usd": 0.01, "note": "ingest estimate", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:57Z", "op": "reserve", "id": "0dfc5ae3", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:36:57Z", "op": "settle", "id": "0dfc5ae3", "usd": 0.000502, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:36:57Z", "op": "reserve", "id": "8734ee80", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:36:58Z", "op": "settle", "id": "8734ee80", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:37:03Z", "op": "reserve", "id": "9114ca36", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:37:04Z", "op": "settle", "id": "9114ca36", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:37:09Z", "op": "reserve", "id": "7aa1af7f", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:37:09Z", "op": "settle", "id": "7aa1af7f", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:37:14Z", "op": "reserve", "id": "243e13bc", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:37:15Z", "op": "settle", "id": "243e13bc", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:37:20Z", "op": "reserve", "id": "63a38a6e", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:37:21Z", "op": "settle", "id": "63a38a6e", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:37:26Z", "op": "reserve", "id": "6ed43beb", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:37:27Z", "op": "settle", "id": "6ed43beb", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:37:32Z", "op": "reserve", "id": "5d640a0a", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:37:33Z", "op": "settle", "id": "5d640a0a", "usd": 0.000502, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:37:33Z", "op": "reserve", "id": "7fc62cdc", "group": "inference", "usd": 0.01, "what": "index addDocs"}
+{"t": "2026-12-03T09:37:37Z", "op": "settle", "id": "7fc62cdc", "usd": 0.01, "note": "ingest estimate", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:40:53Z", "op": "reserve", "id": "155c93b3", "group": "inference", "usd": 0.001628, "what": "b8"}
+{"t": "2026-12-03T09:40:54Z", "op": "settle", "id": "155c93b3", "usd": 2.8e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:40:54Z", "op": "reserve", "id": "13f0d6c9", "group": "inference", "usd": 0.001628, "what": "b8"}
+{"t": "2026-12-03T09:40:55Z", "op": "settle", "id": "13f0d6c9", "usd": 2e-06, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:40:55Z", "op": "reserve", "id": "9f487233", "group": "inference", "usd": 0.001628, "what": "b8"}
+{"t": "2026-12-03T09:40:55Z", "op": "settle", "id": "9f487233", "usd": 2.8e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:40:55Z", "op": "reserve", "id": "cbdaeff5", "group": "inference", "usd": 0.004416, "what": "b8"}
+{"t": "2026-12-03T09:40:57Z", "op": "settle", "id": "cbdaeff5", "usd": 0.000629, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:40:57Z", "op": "reserve", "id": "9b48d7c8", "group": "inference", "usd": 0.004416, "what": "b8"}
+{"t": "2026-12-03T09:40:58Z", "op": "settle", "id": "9b48d7c8", "usd": 0.000263, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:40:58Z", "op": "reserve", "id": "5d8d6ecb", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:40:59Z", "op": "settle", "id": "5d8d6ecb", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:40:59Z", "op": "reserve", "id": "8d18fa9a", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:40:59Z", "op": "settle", "id": "8d18fa9a", "usd": 0.000502, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:40:59Z", "op": "reserve", "id": "72f61590", "group": "inference", "usd": 0.01, "what": "index addDocs"}
+{"t": "2026-12-03T09:41:03Z", "op": "settle", "id": "72f61590", "usd": 0.01, "note": "ingest estimate", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:09Z", "op": "reserve", "id": "191332ba", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:09Z", "op": "settle", "id": "191332ba", "usd": 0.000502, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:09Z", "op": "reserve", "id": "e7e100d4", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:10Z", "op": "settle", "id": "e7e100d4", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:15Z", "op": "reserve", "id": "3db801b1", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:16Z", "op": "settle", "id": "3db801b1", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:21Z", "op": "reserve", "id": "48510ab5", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:22Z", "op": "settle", "id": "48510ab5", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:27Z", "op": "reserve", "id": "4e36d956", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:28Z", "op": "settle", "id": "4e36d956", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:33Z", "op": "reserve", "id": "aac352b2", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:33Z", "op": "settle", "id": "aac352b2", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:38Z", "op": "reserve", "id": "6b175f5b", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:40Z", "op": "settle", "id": "6b175f5b", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:45Z", "op": "reserve", "id": "99c6ca8e", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:45Z", "op": "settle", "id": "99c6ca8e", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:50Z", "op": "reserve", "id": "831b4283", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:51Z", "op": "settle", "id": "831b4283", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:41:56Z", "op": "reserve", "id": "0cf42e75", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:41:57Z", "op": "settle", "id": "0cf42e75", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:02Z", "op": "reserve", "id": "6b0ec3fb", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:42:03Z", "op": "settle", "id": "6b0ec3fb", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:03Z", "op": "reserve", "id": "3953e600", "group": "inference", "usd": 0.002138, "what": "b8"}
+{"t": "2026-12-03T09:42:04Z", "op": "settle", "id": "3953e600", "usd": 0.00061, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:04Z", "op": "reserve", "id": "2e31c062", "group": "inference", "usd": 0.01, "what": "index addDocs"}
+{"t": "2026-12-03T09:42:08Z", "op": "settle", "id": "2e31c062", "usd": 0.01, "note": "ingest estimate", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "2015e0ea", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "e347a8df", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "71dd10b0", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "6afc6236", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "b24bf4ef", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "ba259f26", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "d5c4d530", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "dace27e2", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "0b9f6eba", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "091651cb", "group": "inference", "usd": 0.001548, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "b382f5c1", "group": "inference", "usd": 0.001549, "what": "b9"}
+{"t": "2026-12-03T09:42:21Z", "op": "reserve", "id": "da885eb6", "group": "inference", "usd": 0.001549, "what": "b9"}
+{"t": "2026-12-03T09:42:22Z", "op": "settle", "id": "ba259f26", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:22Z", "op": "settle", "id": "71dd10b0", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:22Z", "op": "settle", "id": "b24bf4ef", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:22Z", "op": "settle", "id": "0b9f6eba", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:22Z", "op": "settle", "id": "dace27e2", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:22Z", "op": "settle", "id": "da885eb6", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:22Z", "op": "settle", "id": "091651cb", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:22Z", "op": "settle", "id": "e347a8df", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:23Z", "op": "settle", "id": "d5c4d530", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:23Z", "op": "settle", "id": "b382f5c1", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:23Z", "op": "settle", "id": "2015e0ea", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:23Z", "op": "settle", "id": "6afc6236", "usd": 2.7e-05, "note": "from usage", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:23Z", "op": "reserve", "id": "086bb1b9", "group": "inference", "usd": 0.15, "what": "b10"}
+{"t": "2026-12-03T09:42:28Z", "op": "settle", "id": "086bb1b9", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:42:28Z", "op": "reserve", "id": "74e224aa", "group": "inference", "usd": 0.15, "what": "b10"}
+{"t": "2026-12-03T09:47:20Z", "op": "reserve", "id": "365a4f0a", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:21Z", "op": "settle", "id": "365a4f0a", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:21Z", "op": "reserve", "id": "24f6e863", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:22Z", "op": "settle", "id": "24f6e863", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:22Z", "op": "reserve", "id": "1f6135da", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:23Z", "op": "settle", "id": "1f6135da", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:23Z", "op": "reserve", "id": "af5c2905", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:24Z", "op": "settle", "id": "af5c2905", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:24Z", "op": "reserve", "id": "0eec2ea1", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:24Z", "op": "settle", "id": "0eec2ea1", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:24Z", "op": "reserve", "id": "0dbdfdc6", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:25Z", "op": "settle", "id": "0dbdfdc6", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:25Z", "op": "reserve", "id": "670d98c8", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:26Z", "op": "settle", "id": "670d98c8", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:26Z", "op": "reserve", "id": "59a45cbe", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:27Z", "op": "settle", "id": "59a45cbe", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:27Z", "op": "reserve", "id": "5d813bab", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:28Z", "op": "settle", "id": "5d813bab", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:28Z", "op": "reserve", "id": "5f3c0699", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:29Z", "op": "settle", "id": "5f3c0699", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:29Z", "op": "reserve", "id": "4bdfaa4d", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:30Z", "op": "settle", "id": "4bdfaa4d", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:30Z", "op": "reserve", "id": "e3c067b1", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:32Z", "op": "settle", "id": "e3c067b1", "usd": 0.0, "note": "refused with 413", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:32Z", "op": "reserve", "id": "ff79ef67", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:32Z", "op": "settle", "id": "ff79ef67", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:32Z", "op": "reserve", "id": "071e583d", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:33Z", "op": "settle", "id": "071e583d", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:33Z", "op": "reserve", "id": "6262d102", "group": "tasks", "usd": 0.169, "what": "c1"}
+{"t": "2026-12-03T09:47:34Z", "op": "settle", "id": "6262d102", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:34Z", "op": "reserve", "id": "dbdbf5d6", "group": "tasks", "usd": 0.6, "what": "c1"}
+{"t": "2026-12-03T09:47:35Z", "op": "settle", "id": "dbdbf5d6", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:35Z", "op": "reserve", "id": "29ffbf3e", "group": "tasks", "usd": 0.6, "what": "c1"}
+{"t": "2026-12-03T09:47:36Z", "op": "settle", "id": "29ffbf3e", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:36Z", "op": "reserve", "id": "f3d00edc", "group": "tasks", "usd": 0.6, "what": "c1"}
+{"t": "2026-12-03T09:47:36Z", "op": "settle", "id": "f3d00edc", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:36Z", "op": "reserve", "id": "dd3fed4b", "group": "tasks", "usd": 0.17, "what": "c1"}
+{"t": "2026-12-03T09:47:37Z", "op": "settle", "id": "dd3fed4b", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:47:51Z", "op": "reserve", "id": "ac10ba61", "group": "tasks", "usd": 0.26, "what": "c2"}
+{"t": "2026-12-03T09:48:22Z", "op": "settle", "id": "ac10ba61", "usd": 0.107344, "note": "completed, traffic counted as $0.10", "ref": "task_b8713ed9e22a44dc8b3bad2118f06672", "unknown": true}
+{"t": "2026-12-03T09:48:26Z", "op": "reserve", "id": "b424c4db", "group": "tasks", "usd": 0.26, "what": "c2"}
+{"t": "2026-12-03T09:48:51Z", "op": "settle", "id": "b424c4db", "usd": 0.106838, "note": "completed, traffic counted as $0.10", "ref": "task_4e769274908649f8b4204a9bc3aa22a4", "unknown": true}
+{"t": "2026-12-03T09:48:51Z", "op": "reserve", "id": "b4e3315b", "group": "tasks", "usd": 0.26, "what": "c2"}
+{"t": "2026-12-03T09:49:21Z", "op": "settle", "id": "b4e3315b", "usd": 0.108071, "note": "completed, traffic counted as $0.10", "ref": "task_c2d866d19ee248ad8c2e0a31cfe31ee2", "unknown": true}
+{"t": "2026-12-03T09:49:21Z", "op": "reserve", "id": "de039599", "group": "tasks", "usd": 0.26, "what": "c2"}
+{"t": "2026-12-03T09:49:46Z", "op": "settle", "id": "de039599", "usd": 0.106841, "note": "completed, traffic counted as $0.10", "ref": "task_8c9907baaa1142a2a1813eed7860ed98", "unknown": true}
+{"t": "2026-12-03T09:49:46Z", "op": "reserve", "id": "56d2dd31", "group": "tasks", "usd": 0.26, "what": "c2"}
+{"t": "2026-12-03T09:50:20Z", "op": "settle", "id": "56d2dd31", "usd": 0.107448, "note": "completed, traffic counted as $0.10", "ref": "task_e9f38efa968b439a9ecef46d80fe4864", "unknown": true}
+{"t": "2026-12-03T09:50:36Z", "op": "reserve", "id": "4c1c4676", "group": "tasks", "usd": 0.31, "what": "c3"}
+{"t": "2026-12-03T09:51:01Z", "op": "settle", "id": "4c1c4676", "usd": 0.106231, "note": "completed, traffic counted as $0.10", "ref": "task_efec1ad61ff54a44863c1b1d1c5fca14", "unknown": true}
+{"t": "2026-12-03T09:51:01Z", "op": "reserve", "id": "865fd27d", "group": "tasks", "usd": 0.31, "what": "c3"}
+{"t": "2026-12-03T09:51:44Z", "op": "settle", "id": "865fd27d", "usd": 0.108838, "note": "completed, traffic counted as $0.10", "ref": "task_698dffd452984940bda83b05abaff9a1", "unknown": true}
+{"t": "2026-12-03T09:51:44Z", "op": "reserve", "id": "cda5b10e", "group": "tasks", "usd": 0.17, "what": "c4"}
+{"t": "2026-12-03T09:52:52Z", "op": "settle", "id": "cda5b10e", "usd": 0.111313, "note": "failed, traffic counted as $0.10", "ref": "task_1b02b981239d45e2b14b23828f70235f", "unknown": true}
+{"t": "2026-12-03T09:53:01Z", "op": "reserve", "id": "ae8c2ff9", "group": "tasks", "usd": 0.26, "what": "c4"}
+{"t": "2026-12-03T09:54:07Z", "op": "settle", "id": "ae8c2ff9", "usd": 0.110311, "note": "failed, traffic counted as $0.10", "ref": "task_99d77f057c26487c96640459d07c62b8", "unknown": true}
+{"t": "2026-12-03T09:54:32Z", "op": "reserve", "id": "f94faf3b", "group": "tasks", "usd": 0.26, "what": "c5"}
+{"t": "2026-12-03T09:54:39Z", "op": "settle", "id": "f94faf3b", "usd": 0.100333, "note": "cancelled, traffic counted as $0.10", "ref": "task_dd9f54e3149749d28d2a1bf464473cbe", "unknown": true}
+{"t": "2026-12-03T09:55:40Z", "op": "reserve", "id": "5b29664d", "group": "tasks", "usd": 0.26, "what": "c5"}
+{"t": "2026-12-03T09:56:04Z", "op": "settle", "id": "5b29664d", "usd": 0.105969, "note": "cancelled, traffic counted as $0.10", "ref": "task_42aa73e7f539430791b0070c198e7c0d", "unknown": true}
+{"t": "2026-12-03T09:57:07Z", "op": "reserve", "id": "136bb876", "group": "tasks", "usd": 0.26, "what": "c6"}
+{"t": "2026-12-03T09:57:07Z", "op": "reserve", "id": "af8a0ea4", "group": "tasks", "usd": 0.26, "what": "c6"}
+{"t": "2026-12-03T09:57:08Z", "op": "settle", "id": "af8a0ea4", "usd": 0.0, "note": "same task returned", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:57:08Z", "op": "reserve", "id": "51251611", "group": "tasks", "usd": 0.26, "what": "c6"}
+{"t": "2026-12-03T09:57:09Z", "op": "settle", "id": "51251611", "usd": 0.0, "note": "refused with 422", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:57:15Z", "op": "settle", "id": "136bb876", "usd": 0.100333, "note": "cancelled, traffic counted as $0.10", "ref": "task_39ecd4a2c74f48c3ac37ee90240035e1", "unknown": true}
+{"t": "2026-12-03T09:57:15Z", "op": "reserve", "id": "125c544f", "group": "tasks", "usd": 0.26, "what": "c6"}
+{"t": "2026-12-03T09:57:15Z", "op": "reserve", "id": "a8dbe1ab", "group": "tasks", "usd": 0.26, "what": "c6"}
+{"t": "2026-12-03T09:57:16Z", "op": "settle", "id": "a8dbe1ab", "usd": 0.0, "note": "same task returned", "ref": null, "unknown": false}
+{"t": "2026-12-03T09:57:23Z", "op": "settle", "id": "125c544f", "usd": 0.100333, "note": "cancelled, traffic counted as $0.10", "ref": "task_47109ad8f5894469b82bed667bdf38b3", "unknown": true}
+{"t": "2026-12-03T09:57:35Z", "op": "reserve", "id": "649d1e12", "group": "tasks", "usd": 0.26, "what": "c8"}
+{"t": "2026-12-03T09:58:06Z", "op": "settle", "id": "649d1e12", "usd": 0.108001, "note": "completed, traffic counted as $0.10", "ref": "task_cba2cd36ae234a2bbdf3642a0ea1b4d9", "unknown": true}
+{"t": "2026-12-03T09:58:06Z", "op": "reserve", "id": "045f4873", "group": "tasks", "usd": 0.26, "what": "c8"}
+{"t": "2026-12-03T09:58:27Z", "op": "settle", "id": "045f4873", "usd": 0.105854, "note": "completed, traffic counted as $0.10", "ref": "task_07c5cf58886a4e328c8fdfda4b77d1b7", "unknown": true}
+{"t": "2026-12-03T09:58:27Z", "op": "reserve", "id": "eb49da10", "group": "tasks", "usd": 0.26, "what": "c8"}
+{"t": "2026-12-03T09:59:03Z", "op": "settle", "id": "eb49da10", "usd": 0.105142, "note": "completed, traffic counted as $0.10", "ref": "task_0b8aafe382c54d6e86300c5216bde66b", "unknown": true}
+{"t": "2026-12-03T09:59:03Z", "op": "reserve", "id": "1f9fc69b", "group": "tasks", "usd": 0.26, "what": "c8"}
+{"t": "2026-12-03T09:59:24Z", "op": "settle", "id": "1f9fc69b", "usd": 0.105665, "note": "completed, traffic counted as $0.10", "ref": "task_8b3ce6fe061d4c88adcff76e9494cc2d", "unknown": true}
+{"t": "2026-12-03T09:59:24Z", "op": "reserve", "id": "6648a159", "group": "tasks", "usd": 0.26, "what": "c8"}
+{"t": "2026-12-03T09:59:55Z", "op": "settle", "id": "6648a159", "usd": 0.106285, "note": "completed, traffic counted as $0.10", "ref": "task_7eedcfc681d54972b71d5be59106cdcb", "unknown": true}
+{"t": "2026-12-03T09:59:55Z", "op": "reserve", "id": "c1b1a966", "group": "tasks", "usd": 0.26, "what": "c8"}
+{"t": "2026-12-03T10:00:25Z", "op": "settle", "id": "c1b1a966", "usd": 0.107129, "note": "completed, traffic counted as $0.10", "ref": "task_fda4a852687d4affa8aa66a777af328a", "unknown": true}
+{"t": "2026-12-03T10:02:24Z", "op": "reserve", "id": "7477f55d", "group": "inference", "usd": 0.001639, "what": "b1"}
+{"t": "2026-12-03T10:02:25Z", "op": "settle", "id": "7477f55d", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:25Z", "op": "reserve", "id": "ce7738fc", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T10:02:26Z", "op": "settle", "id": "ce7738fc", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:26Z", "op": "reserve", "id": "5c35ee0b", "group": "inference", "usd": 0.001616, "what": "b1"}
+{"t": "2026-12-03T10:02:26Z", "op": "settle", "id": "5c35ee0b", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:26Z", "op": "reserve", "id": "d7e8be1d", "group": "inference", "usd": 0.00162, "what": "b1"}
+{"t": "2026-12-03T10:02:27Z", "op": "settle", "id": "d7e8be1d", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:27Z", "op": "reserve", "id": "3400a256", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T10:02:28Z", "op": "settle", "id": "3400a256", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:28Z", "op": "reserve", "id": "a2679634", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T10:02:29Z", "op": "settle", "id": "a2679634", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:29Z", "op": "reserve", "id": "085ad766", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T10:02:30Z", "op": "settle", "id": "085ad766", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:30Z", "op": "reserve", "id": "86d64f20", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T10:02:30Z", "op": "settle", "id": "86d64f20", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:30Z", "op": "reserve", "id": "608324f2", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T10:02:31Z", "op": "settle", "id": "608324f2", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:31Z", "op": "reserve", "id": "cd2849f4", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T10:02:32Z", "op": "settle", "id": "cd2849f4", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:32Z", "op": "reserve", "id": "396bf54d", "group": "inference", "usd": 0.001623, "what": "b1"}
+{"t": "2026-12-03T10:02:32Z", "op": "settle", "id": "396bf54d", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:32Z", "op": "reserve", "id": "d9372749", "group": "inference", "usd": 0.001, "what": "b1"}
+{"t": "2026-12-03T10:02:34Z", "op": "settle", "id": "d9372749", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:34Z", "op": "reserve", "id": "36979a2e", "group": "inference", "usd": 0.001633, "what": "b1"}
+{"t": "2026-12-03T10:02:34Z", "op": "settle", "id": "36979a2e", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:34Z", "op": "reserve", "id": "f5751629", "group": "inference", "usd": 0.00163, "what": "b1"}
+{"t": "2026-12-03T10:02:35Z", "op": "settle", "id": "f5751629", "usd": 0.0, "note": "refused with 401", "ref": null, "unknown": false}
+{"t": "2026-12-03T10:02:35Z", "op": "reserve", "id": "02daf890", "group": "inference", "usd": 0.00154, "what": "b1"}
+{"t": "2026-12-03T10:02:36Z", "op": "settle", "id": "02daf890", "usd": 0.0, "note": "refused with 400", "ref": null, "unknown": false}

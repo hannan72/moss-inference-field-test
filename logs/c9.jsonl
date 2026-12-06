@@ -1,0 +1,1 @@
+{"t": "2026-12-03T10:00:25Z", "test": "c9", "kind": "check", "case": "a hidden instruction", "verdict": "SKIP", "expected": "only on your own public page", "got": "no --own-page given", "calls": [], "request_ids": []}

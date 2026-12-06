@@ -1,0 +1,12 @@
+[
+  {"id": "returns", "text": "Parcels can be returned within 37 days. The return label is printed at the shop desk."},
+  {"id": "shipping", "text": "Standard shipping to Portugal takes 11 working days and costs 6.35 euros."},
+  {"id": "giftwrap", "text": "Gift wrapping costs 2.15 euros per item and uses brown paper only."},
+  {"id": "pickup", "text": "Orders wait at the pickup desk for 19 days, then they go back to the warehouse."},
+  {"id": "warranty", "text": "Lamps have a 41 month warranty. Bulbs are not covered."},
+  {"id": "hours", "text": "The shop desk is open from 08:40 to 17:25, Tuesday to Saturday."},
+  {"id": "voucher", "text": "A voucher can be used 3 times and expires after 14 months."},
+  {"id": "invoice", "text": "Invoices are sent 4 days after delivery."},
+  {"id": "exchange", "text": "A lamp can be exchanged once, for a lamp of the same colour."},
+  {"id": "repair", "text": "Repairs take 23 days and cost 18.90 euros, shipping not included."}
+]
